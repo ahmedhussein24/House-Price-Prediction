@@ -1,5 +1,5 @@
 """
-House Price Prediction - Data Cleaning, EDA, Training, Export
+House Price Prediction
 Run with: python house_price_model.py
 To Run the site: cd PATH\fronted
                  npm run dev
