@@ -1,7 +1,8 @@
 """
 House Price Prediction - Data Cleaning, EDA, Training, Export
-Egyptian cities + EGP currency + bedrooms feature
 Run with: python house_price_model.py
+To Run the site: cd PATH\fronted
+                 npm run dev
 """
 
 import pandas as pd
